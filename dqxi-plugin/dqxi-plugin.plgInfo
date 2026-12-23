@@ -1,0 +1,25 @@
+Author: DQXI translation project
+
+Version: # Plugin version - keep in sync with PLUGIN_VERSION in includes/common.h
+    Major: 0
+    Minor: 9
+    Revision: 0
+
+Targets: # Low TitleId(s) this plugin is compatible with (DQXI 3DS = 0004000000199200)
+    - 0x00199200
+
+Title: DQXI Translation Plugin
+
+Summary: Crash reports, start-up checks and breadcrumbs for the DQXI translation patch
+
+Description: |
+  Catches game crashes on the game's own threads and writes a decoded report under
+  /3ds/dqxi-installer/reports/plugin/, checks the patched game in memory at start-up
+  (status.txt), keeps breadcrumbs and a memory history of the game's heaps in RAM, saved to
+  the SD card only with a crash or bug report. SELECT + Up opens the menu.
+
+Compatibility: Any
+
+MemorySize: 5MiB
+
+UsePrivateMemory: false
